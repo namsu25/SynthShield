@@ -1,0 +1,130 @@
+{
+ "source": "NSMMF-250K v1.1 (CC0), synthetic Nigerian mobile money",
+ "mule_wallets": {
+  "wallets": 14996,
+  "mules": 40,
+  "models": {
+   "tabular": {
+    "pr_auc": 0.15944564196453387,
+    "recall_at_fpr_0.005": 0.4,
+    "recall_at_fpr_0.05": 0.775,
+    "precision_at_40": 0.275
+   },
+   "graph": {
+    "pr_auc": 0.20993855901558442,
+    "recall_at_fpr_0.005": 0.375,
+    "recall_at_fpr_0.05": 0.775,
+    "precision_at_40": 0.325
+   },
+   "gnn": {
+    "pr_auc": 0.1255918422146211,
+    "recall_at_fpr_0.005": 0.225,
+    "recall_at_fpr_0.05": 0.5,
+    "precision_at_40": 0.2
+   },
+   "senders_only": {
+    "pr_auc": 0.2716154627510635,
+    "recall_at_fpr_0.005": 0.35,
+    "recall_at_fpr_0.05": 0.575,
+    "precision_at_40": 0.275
+   }
+  },
+  "gain_graph_vs_tabular_ci": [
+   -0.004900373142719806,
+   0.12212188351476387
+  ],
+  "gain_gnn_vs_tabular_ci": [
+   -0.12124474119685649,
+   0.028099886074459915
+  ],
+  "mules_in_a_cluster": 0.075,
+  "mule_fast_out": 0.010958712102084942,
+  "honest_fast_out": 0.01717780826105007
+ },
+ "transactions": {
+  "test_transactions": 83513,
+  "test_fraud": 406,
+  "models": {
+   "tabular": {
+    "pr_auc": 0.3962026971275985,
+    "recall_at_fpr_0.005": 0.4630541871921182,
+    "recall_at_fpr_0.05": 0.7660098522167488,
+    "precision_at_40": 0.975
+   },
+   "history": {
+    "pr_auc": 0.41566213454983836,
+    "recall_at_fpr_0.005": 0.5246305418719212,
+    "recall_at_fpr_0.05": 0.8078817733990148,
+    "precision_at_40": 0.975
+   },
+   "graph": {
+    "pr_auc": 0.42166328209723714,
+    "recall_at_fpr_0.005": 0.5172413793103449,
+    "recall_at_fpr_0.05": 0.7906403940886699,
+    "precision_at_40": 1.0
+   }
+  },
+  "gain_graph_vs_tabular_ci": [
+   0.0032329270364513914,
+   0.048453140004119384
+  ],
+  "by_type": [
+   {
+    "fraud_type": "account_takeover",
+    "transactions": 64,
+    "recall_tabular": 0.8125,
+    "recall_history": 0.8125,
+    "recall_graph": 0.828125
+   },
+   {
+    "fraud_type": "dormant_wallet_takeover",
+    "transactions": 43,
+    "recall_tabular": 0.7674418604651163,
+    "recall_history": 0.7209302325581395,
+    "recall_graph": 0.6976744186046512
+   },
+   {
+    "fraud_type": "mule_activity",
+    "transactions": 62,
+    "recall_tabular": 0.24193548387096775,
+    "recall_history": 0.7741935483870968,
+    "recall_graph": 0.6612903225806451
+   },
+   {
+    "fraud_type": "rapid_cashout",
+    "transactions": 44,
+    "recall_tabular": 0.022727272727272728,
+    "recall_history": 0.022727272727272728,
+    "recall_graph": 0.022727272727272728
+   },
+   {
+    "fraud_type": "sim_device_compromise",
+    "transactions": 54,
+    "recall_tabular": 0.8518518518518519,
+    "recall_history": 0.8148148148148148,
+    "recall_graph": 0.7962962962962963
+   },
+   {
+    "fraud_type": "social_engineering",
+    "transactions": 104,
+    "recall_tabular": 0.1346153846153846,
+    "recall_history": 0.17307692307692307,
+    "recall_graph": 0.17307692307692307
+   },
+   {
+    "fraud_type": "velocity_fraud",
+    "transactions": 35,
+    "recall_tabular": 0.7714285714285715,
+    "recall_history": 0.5428571428571428,
+    "recall_graph": 0.6857142857142857
+   },
+   {
+    "fraud_type": "mule_activity_new_wallets",
+    "transactions": 1,
+    "recall_tabular": 0.0,
+    "recall_history": 0.0,
+    "recall_graph": 0.0
+   }
+  ]
+ }
+}
